@@ -18,3 +18,4 @@ h2{font-size:20px;margin:32px 0 8px}
 .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 10px}
 .links a{display:inline-block;margin-right:16px}
 footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--muted)}
+header .wrap{justify-content:space-between;gap:12px}.topnav{display:flex;gap:14px;flex-wrap:wrap}.topnav a{font-weight:500;font-size:14px;color:var(--muted)}.topnav a:hover{color:var(--fg)}
