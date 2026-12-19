@@ -1,43 +1,100 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>박물관 탐험 · Z Studio</title><meta name="description" content="학교 단체 관람을 위한 박물관 미션 앱. 국립고궁박물관·서울역사박물관 전시실을 돌며 유물 문제를 풀고, 선생님은 반 전체 진도를 실시간으로 확인해요."><meta name="theme-color" content="#f7f3ea"><link rel="canonical" href="https://zstudio.kr/museum/"><meta property="og:title" content="박물관 탐험 · Z Studio"><meta property="og:description" content="학교 단체 관람을 위한 박물관 미션 앱. 국립고궁박물관·서울역사박물관 전시실을 돌며 유물 문제를 풀고, 선생님은 반 전체 진도를 실시간으로 확인해요."><meta property="og:type" content="website"><link rel="stylesheet" href="site.css?v=20261215"></head>
-<body><a class="skip" href="#main">본문 바로가기</a><header><div class="wrap header-inner"><a class="brand" href="../">Z Studio</a><nav class="tabs" aria-label="박물관 탐험 메뉴"><a href="./" aria-current="page">앱 소개</a><a href="support.html">이용 안내</a><a href="teacher-guide/">선생님 가이드</a><a href="privacy.html">개인정보</a></nav></div></header>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박물관 미션 클리어 · 박물관 현장학습 미션 앱 · Z Studio</title>
+<meta name="description" content="박물관 가면 로비에만 있는 아이들, 이제 전시실로. 국립고궁박물관·서울역사박물관 전시실을 돌며 유물 문제를 풀고, 선생님은 반 전체 진도를 실시간으로 확인하는 현장학습 앱이에요.">
+<meta name="theme-color" content="#f7f3ea"><link rel="canonical" href="https://zstudio.kr/museum/">
+<meta property="og:title" content="박물관 미션 클리어 · 박물관 현장학습 미션 앱">
+<meta property="og:description" content="수업 코드 하나로 입장, 선생님은 실시간 진도 확인. 국립고궁박물관·서울역사박물관 현장학습용 미션 앱이에요.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://zstudio.kr/museum/">
+<meta property="og:image" content="https://zstudio.kr/museum/teacher-guide/img/s01-home.webp">
+<link rel="stylesheet" href="site.css?v=20261215">
+<style>
+.hero2{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-bottom:64px}
+.hero2 h1{font-family:"Apple Myungjo","Nanum Myeongjo","Noto Serif KR",serif;font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.25;margin:14px 0 20px}
+.hero2 h1 em{font-style:normal;color:var(--accent)}
+.appname{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px}
+.appname i{width:22px;height:22px;border-radius:6px;background:var(--accent);display:inline-block}
+.phones{position:relative;height:520px}
+.phone{position:absolute;width:236px;border-radius:30px;border:8px solid #1d1b18;background:#1d1b18;overflow:hidden;box-shadow:0 24px 60px rgba(60,40,20,.22)}
+.phone img{display:block;width:100%;height:auto;border-radius:22px}
+.phone.a{left:6%;top:0;transform:rotate(-4deg);z-index:2}
+.phone.b{right:4%;top:56px;transform:rotate(5deg)}
+.pain{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.pain .tile b{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:6px;text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--accent) 60%,transparent)}
+.pain .tile h3{margin-top:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px;counter-reset:f}
+.flow figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px 18px;counter-increment:f}
+.flow img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);background:var(--soft)}
+.flow figcaption{margin-top:14px;font-size:15px;line-height:1.6;color:var(--muted)}
+.flow figcaption strong{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.flow figcaption strong::before{content:counter(f) ". ";color:var(--accent)}
+.feature{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center;margin-top:40px}
+.feature.flip{grid-template-columns:1fr 300px}.feature.flip .shot{order:2}
+.feature .shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;background:var(--soft);border-radius:20px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(60,40,20,.12)}
+.feature h3{font-size:23px;margin-top:6px}
+.museums .tile h3{font-size:22px}
+.halls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px;padding:0!important;list-style:none}
+.halls li{font-size:14px;background:var(--soft);border-radius:999px;padding:4px 12px}
+.cta{background:var(--ink);color:var(--card);border-radius:24px;padding:40px;margin-top:20px}
+.cta h2{color:var(--card)}.cta p{color:color-mix(in srgb,var(--card) 80%,transparent)}
+.cta .button{background:var(--card);color:var(--ink);border-color:var(--card)}.cta .button.secondary{background:transparent;color:var(--card);border-color:color-mix(in srgb,var(--card) 50%,transparent)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.hero2{grid-template-columns:1fr;gap:12px;padding-bottom:40px}.phones{height:420px;max-width:380px;margin:auto;width:100%}.phone{width:178px;border-width:6px;border-radius:24px}.phone img{border-radius:18px}.phone.a{left:2%}.phone.b{right:2%;top:48px}
+.pain{grid-template-columns:1fr}.feature,.feature.flip{grid-template-columns:1fr;gap:18px}.feature .shot{max-width:320px}.feature.flip .shot{order:0}.cta{padding:28px 22px}}
+@media(prefers-color-scheme:dark){.phone{border-color:#000;background:#000}}
+</style></head>
+<body><a class="skip" href="#main">본문 바로가기</a><header><div class="wrap header-inner"><a class="brand" href="../">Z Studio</a><nav class="tabs" aria-label="박물관 미션 클리어 메뉴"><a href="./" aria-current="page">앱 소개</a><a href="support.html">이용 안내</a><a href="teacher-guide/">선생님 가이드</a><a href="privacy.html">개인정보</a></nav></div></header>
 <main id="main"><div class="wrap">
-<section class="hero" aria-labelledby="hero-title"><div>
-<p class="eyebrow">학교 단체 관람을 위한 미션 앱</p>
-<h1 id="hero-title">전시실을 걸으며<br>유물에 숨은 답을 찾아요.</h1>
-<p class="lead">박물관 탐험<br>학생은 수업 코드와 번호만으로 입장해 전시관별 문제를 풀고,<br>선생님은 반 전체의 진도를 한 화면에서 확인해요.</p>
-<div class="actions"><a class="button" href="mailto:jihodev16@gmail.com?subject=%EB%B0%95%EB%AC%BC%EA%B4%80%20%ED%83%90%ED%97%98%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">학교 도입 문의</a><a class="button secondary" href="#how">수업 흐름 보기</a></div>
-<p class="small">학교 단위로 사전 신청 후 이용 · 학생 이름과 연락처를 받지 않아요</p>
-</div><div class="seal" aria-hidden="true"><div class="stamp"><span>博</span><span>物</span><span>探</span><span>險</span></div></div></section>
 
-<section class="section" id="museums"><p class="eyebrow">지원하는 박물관</p><h2>두 곳의 박물관, 100여 개의 유물 문제</h2>
-<p class="section-intro muted">전시관을 고르면 그 전시실에 있는 유물을 사진과 함께 문제로 만나요. 문제는 실제 전시 해설을 바탕으로 만들었어요.</p>
-<div class="grid two">
-<article class="tile"><span class="number">서울 종로구 · 경복궁 안</span><h3>국립고궁박물관</h3><ul><li>조선의 국왕</li><li>왕실의 생활</li><li>대한제국</li><li>궁중서화</li><li>왕실의례</li><li>과학문화</li></ul><p class="small">어보·일월오봉도·영친왕비 적의 등 조선 왕실 유물</p></article>
-<article class="tile"><span class="number">서울 종로구 · 새문안로</span><h3>서울역사박물관</h3><ul><li>조선시대 서울</li><li>대한제국기 서울</li><li>일제강점기 서울</li><li>고도성장기 서울</li></ul><p class="small">한양에서 오늘의 서울까지, 도시의 변화를 따라가는 문제</p></article>
+<section class="hero2" aria-labelledby="hero-title"><div>
+<span class="appname"><i aria-hidden="true"></i>박물관 미션 클리어</span>
+<h1 id="hero-title">로비에만 있던 아이들,<br><em>전시실로</em> 보내는 법.</h1>
+<p class="lead">학생은 손에 든 휴대폰으로 유물 속 단서를 찾아 미션을 풀고, 선생님은 누가 어디까지 했는지 한 화면에서 확인해요.</p>
+<div class="actions"><a class="button" href="mailto:jihodev16@gmail.com?subject=%EB%B0%95%EB%AC%BC%EA%B4%80%20%EB%AF%B8%EC%85%98%20%ED%81%B4%EB%A6%AC%EC%96%B4%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">학교 도입 문의</a><a class="button secondary" href="teacher-guide/">화면으로 보는 사용법</a></div>
+<p class="small">국립고궁박물관 · 서울역사박물관 · 학교 단위로 신청 후 이용<br>학생 이름과 연락처는 받지 않아요</p>
+</div>
+<div class="phones" role="img" aria-label="앱 화면 예시: 학생용 첫 화면과 선생님 대시보드"><div class="phone a"><img src="teacher-guide/img/s01-home.webp" alt="" width="390" height="844"></div><div class="phone b"><img src="teacher-guide/img/t02-dashboard.webp" alt="" width="390" height="844"></div></div>
+</section>
+
+<section class="section" aria-labelledby="pain-title"><p class="eyebrow">현장학습에서 늘 생기는 일</p><h2 id="pain-title">활동지 대신, 미션으로 바꿨어요.</h2>
+<div class="pain">
+<article class="tile"><b>활동지는 금방 끝</b><h3>전시관마다 이어지는 미션</h3><p>박물관과 전시관을 고르면, 그 전시실 유물을 사진과 함께 문제로 만나요. 직접 찾아 관찰해야 풀 수 있어요.</p></article>
+<article class="tile"><b>누가 어디 있는지 모름</b><h3>번호별 진도가 실시간으로</h3><p>반 평균 달성률, 박물관별 완료 현황, 번호별 진도율을 선생님 휴대폰에서 바로 확인해요.</p></article>
+<article class="tile"><b>집합 안내는 목 아프게</b><h3>공지는 학생 화면으로</h3><p>"3시까지 정문 앞" 같은 안내를 반 전체에 보내고, 몇 명이 읽었는지도 볼 수 있어요.</p></article>
 </div></section>
 
-<section class="section" id="how"><p class="eyebrow">수업 흐름</p><h2>준비는 몇 분, 관람은 스스로.</h2>
-<ol class="steps">
-<li><strong>선생님이 수업 코드를 만들어요</strong>학교 계정으로 로그인해 6자리 수업 코드를 만들면 7일 동안 쓸 수 있어요.</li>
-<li><strong>학생은 코드와 번호로 입장해요</strong>이름·이메일 없이 수업 코드와 번호만 입력해요. 다른 기기로 다시 들어와도 같은 번호면 기록이 이어져요.</li>
-<li><strong>전시실을 돌며 문제를 풀어요</strong>박물관과 전시관을 고르고, 유물을 직접 찾아 관찰하며 답을 입력해요. 답은 자동으로 저장돼요.</li>
-<li><strong>선생님은 진도를 확인해요</strong>반 전체 학생이 몇 문제를 풀었는지 한눈에 보고, 반 공지를 보내 모일 시간과 장소를 알려요.</li>
-</ol></section>
+<section class="section" id="how" aria-labelledby="how-title"><p class="eyebrow">수업 흐름</p><h2 id="how-title">준비는 몇 분, 관람은 스스로.</h2>
+<p class="section-intro muted">학생 명단을 올릴 필요가 없어요. 선생님이 만든 6자리 수업 코드 하나면 반 전체가 들어와요.</p>
+<div class="flow">
+<figure><img src="teacher-guide/img/t02-dashboard.webp" alt="대시보드 맨 위의 수업 코드" loading="lazy" width="390" height="844"><figcaption><strong>코드 알려주기</strong>로그인하면 수업 코드가 바로 보여요. 7일 동안 쓸 수 있어요.</figcaption></figure>
+<figure><img src="teacher-guide/img/s02-login.webp" alt="학생 입장 화면: 수업 코드와 번호 입력" loading="lazy" width="390" height="844"><figcaption><strong>코드 + 번호로 입장</strong>이름·이메일 없이 들어와요. 기기를 바꿔도 같은 번호면 기록이 이어져요.</figcaption></figure>
+<figure><img src="teacher-guide/img/s06-question.webp" alt="유물 사진과 정답 입력 칸이 있는 문제 화면" loading="lazy" width="390" height="844"><figcaption><strong>유물 찾아 풀기</strong>전시실에서 유물을 찾아 답을 입력해요. 틀려도 몇 번이든 다시 풀 수 있어요.</figcaption></figure>
+<figure><img src="teacher-guide/img/t04-students.webp" alt="번호별 진도율이 보이는 학생 관리 화면" loading="lazy" width="390" height="844"><figcaption><strong>진도 확인</strong>진도율 낮은 순으로 정렬해 도움이 필요한 학생을 바로 찾아요.</figcaption></figure>
+</div></section>
 
-<section class="section"><p class="eyebrow">선생님을 위한 기능</p><h2>현장에서 바로 쓰는 관리 도구</h2>
-<div class="grid">
-<article class="tile"><span class="number">01 · 진도 확인</span><h3>반 전체를 한 화면에</h3><p>번호별로 푼 문제 수와 완료 여부를 실시간으로 확인해요.</p></article>
-<article class="tile"><span class="number">02 · 반 공지</span><h3>모일 시간은 앱으로</h3><p>선생님이 쓴 공지를 학생 화면에서 바로 읽을 수 있어요. 학생은 읽기만 가능해요.</p></article>
-<article class="tile"><span class="number">03 · 정답 처리</span><h3>전시가 바뀌어도 괜찮아요</h3><p>유물이 교체되거나 대여 중이라 현장에 없으면, 그 문제를 우리 반이나 학교 전체 정답으로 처리할 수 있어요.</p></article>
-</div>
-<p><a href="teacher-guide/">화면 캡처로 보는 선생님 가이드 →</a> · <a href="https://jihotech16.tistory.com/20" target="_blank" rel="noopener">블로그 후기 보기 ↗</a></p></section>
+<section class="section museums" id="museums" aria-labelledby="museums-title"><p class="eyebrow">지원하는 박물관</p><h2 id="museums-title">두 곳의 박물관, 100여 개의 유물 문제</h2>
+<p class="section-intro muted">문제는 실제 전시 해설을 바탕으로 만들었어요.</p>
+<div class="grid two">
+<article class="tile"><span class="number">서울 종로구 · 경복궁 안</span><h3>국립고궁박물관</h3><ul class="halls"><li>조선의 국왕</li><li>왕실의 생활</li><li>대한제국</li><li>궁중서화</li><li>왕실의례</li><li>과학문화</li></ul><p class="small">어보·일월오봉도·영친왕비 적의 등 조선 왕실 유물</p></article>
+<article class="tile"><span class="number">서울 종로구 · 새문안로</span><h3>서울역사박물관</h3><ul class="halls"><li>조선시대 서울</li><li>대한제국기 서울</li><li>일제강점기 서울</li><li>고도성장기 서울</li></ul><p class="small">한양에서 오늘의 서울까지, 도시의 변화를 따라가는 문제</p></article>
+</div></section>
 
-<section class="section"><h2>학생 정보는 최소한으로.</h2>
-<div class="notice"><p><strong>이름도, 연락처도 받지 않아요</strong><br>학생은 익명으로 입장하며 수업 코드·번호와 문제 답안만 저장돼요. 학생 기록은 마지막 활동 후 30일이 지나면 자동으로 삭제되고, 그리기 활동의 그림은 서버에 올리지 않고 기기에만 남아요.</p></div>
-<p><a href="privacy.html">어떤 정보가 처리되는지 자세히 보기</a></p>
-<p class="small">박물관 탐험은 Z Studio가 만든 교육용 앱으로, 국립고궁박물관·서울역사박물관의 공식 앱이 아니며 두 기관과 제휴 관계가 없습니다. 전시 구성은 박물관 사정에 따라 바뀔 수 있어요.</p>
-<div class="actions"><a class="button" href="support.html">이용 안내 보기</a><a class="button secondary" href="mailto:jihodev16@gmail.com?subject=%EB%B0%95%EB%AC%BC%EA%B4%80%20%ED%83%90%ED%97%98%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">학교 도입 문의</a></div>
+<section class="section" aria-labelledby="tools-title"><p class="eyebrow">선생님을 위한 기능</p><h2 id="tools-title">현장에서 바로 쓰는 관리 도구</h2>
+<div class="feature"><div class="shot"><img src="teacher-guide/img/t06-messages.webp" alt="보낸 공지 목록과 읽은 학생 수" loading="lazy" width="390" height="844"></div><div><span class="number">반 공지</span><h3>모일 시간은 앱으로 알려요</h3><p>공지를 보내면 학생 화면에 빨간 점이 떠요. 공지마다 몇 명이 읽었는지 보이고, 학생은 읽기만 할 수 있어요.</p></div></div>
+<div class="feature flip"><div class="shot"><img src="teacher-guide/img/t07-questions.webp" alt="문제 보기에서 우리 반 모두 정답 처리 버튼" style="object-position:center 82%" loading="lazy" width="390" height="844"></div><div><span class="number">정답 처리</span><h3>전시가 바뀌어도 괜찮아요</h3><p>유물이 교체되거나 대여 중이라 현장에 없으면, 그 문제를 우리 반이나 학교 전체 정답으로 처리해요. 학생은 해설을 보고 바로 다음으로 넘어가요.</p></div></div>
+<div class="feature"><div class="shot"><img src="teacher-guide/img/s07-correct.webp" alt="정답을 맞힌 뒤 보이는 해설 화면" loading="lazy" width="390" height="844"></div><div><span class="number">너그러운 채점</span><h3>띄어쓰기나 단위로 틀리지 않아요</h3><p>띄어쓰기는 상관없고, 숫자 문제는 '1897년'처럼 단위를 붙여도 맞아요. '세종대왕', '빨간색'처럼 학생들이 흔히 쓰는 다른 이름도 정답으로 인정해요.</p></div></div>
 </section>
+
+<section class="section" aria-labelledby="privacy-title"><h2 id="privacy-title">학생 정보는 최소한으로.</h2>
+<div class="notice"><p><strong>이름도, 연락처도 받지 않아요</strong><br>학생은 익명으로 입장하며 수업 코드·번호와 문제 답안만 저장돼요. 학생 기록은 마지막 활동 후 30일이 지나면 자동으로 삭제되고, 그리기 활동의 그림은 서버에 올리지 않고 기기에만 남아요. 현장학습이 끝나면 선생님이 바로 지울 수도 있어요.</p></div>
+<p><a href="privacy.html">어떤 정보가 처리되는지 자세히 보기</a></p>
+</section>
+
+<section class="cta" aria-labelledby="cta-title"><h2 id="cta-title">다음 현장학습, 미션으로 가 보세요.</h2>
+<p>메일로 신청해 주시면 확인 후 학교 코드와 선생님 로그인 방법을 안내해 드려요. 학생 명단은 보내지 않아도 돼요.</p>
+<div class="actions"><a class="button" href="mailto:jihodev16@gmail.com?subject=%EB%B0%95%EB%AC%BC%EA%B4%80%20%EB%AF%B8%EC%85%98%20%ED%81%B4%EB%A6%AC%EC%96%B4%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">학교 도입 문의</a><a class="button secondary" href="teacher-guide/">선생님 가이드</a><a class="button secondary" href="https://jihotech16.tistory.com/20" target="_blank" rel="noopener">블로그 후기 ↗</a></div>
+</section>
+
+<p class="small" style="margin-top:28px">박물관 미션 클리어는 Z Studio가 만든 교육용 앱으로, 국립고궁박물관·서울역사박물관의 공식 앱이 아니며 두 기관과 제휴 관계가 없습니다. 전시 구성은 박물관 사정에 따라 바뀔 수 있어요.</p>
 </div></main>
 <footer><div class="wrap footer-inner"><span>© Z Studio · <a href="mailto:jihodev16@gmail.com">jihodev16@gmail.com</a></span><nav aria-label="하단 메뉴"><a href="./">앱 소개</a><a href="support.html">이용 안내</a><a href="teacher-guide/">선생님 가이드</a><a href="privacy.html">개인정보</a></nav></div></footer></body></html>
